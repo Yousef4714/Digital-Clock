@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: sans-serif;
-    overflow: hidden;
+   
 }
 .hero{
     width: 100%;
@@ -81,16 +81,27 @@ backdrop-filter: blur(40px);
     content: "SECONDS";
 }
 @media (max-width:700px) {
+    /* overflow: hidden;  */
     .cont{
     width: 370px;
     height: 110px;}
-.cont::before , .cont::after {   width: 80px;
+
+.cont::before {
+           width: 180px;
     height: 80px;
+        left: 50px;
+    top: -50px;
+}
+.cont::after {
+    width: 160px;
+    height: 160px;
+     left: 150px;
+    top: 60px;
 }
  .clock span{
     font-size: 50px;
     width: 60px;}
     .clock span:nth-child(1):after ,.clock span:nth-child(3):after ,.clock span:nth-child(5):after{
-    content: "Hours";
     font-size: 10px;}
+
 }
